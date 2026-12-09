@@ -14,4 +14,4 @@ RUN npm run build
 ENV NODE_ENV=production
 ENV PORT=8080
 EXPOSE 8080
-CMD ["sleep", "infinity"]
+CMD ["sh", "-c", "node -e \"require('argon2'); console.log('argon2 ok')\"; node -e \"require('better-sqlite3'); console.log('sqlite ok')\"; sleep infinity"]
